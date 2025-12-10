@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #table1{
+            width: 50%;
+            border-collapse: collapse;
+            background-color: #e6e6e6;
+        }
+        #table1 th, #table1 td{
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+        
+        #caption1{
+            background-color: #e6e6e6;
+        }
+    </style>
+</head>
+<body>
+    <h1>Taska on Table</h1>
+    <h2>1</h2>
+    <table id="table1" border="1" cellpadding="5" cellspacing="0" align="center">
+        <caption id="caption1">A test table with merged cells</caption>
+        <tr>
+            <th rowspan="2"></th>
+            <th colspan="2">Average</th>
+            <th rowspan="2">Red Eyes</th>
+        </tr>
+        <tr>
+            <th>height</th>
+            <th>weight</th>
+        </tr>
+        <tr>
+            <th>Males</th>
+            <td>1.9</td>
+            <td>0.003</td>
+            <td>40%</td>
+        </tr>
+        <tr>
+            <th>Females</th>
+            <td>1.7</td>
+            <td>0.002</td>
+            <td>43%</td>
+        </tr>
+    <table>
+    <!-- 2. Product / Flavors -->
+    <h2>2</h2>
+    <table border="1" cellpadding="5" cellspacing="2" align="center">
+        <tr>
+            <th>Product</th>
+            <th>Flavors</th>
+        </tr>
+        <tr>
+            <td rowspan="3">Milk</td>
+            <td>Almond</td>
+        </tr>
+        <tr>
+            <td>Mango</td>
+        </tr>
+        <tr>
+            <td>Chocolate</td>
+        </tr>
+        <tr>
+            <td colspan="2">These are exclusive flavors</td>
+        </tr>
+    </table>
+    <h2>3</h2>
+    <table id="table1" cellpadding="5" cellspacing="0" align="center">
+        <tr>
+            <th>Client_Name</th>
+            <th>John</th>
+            <th rowspan="2">id</th>
+            <th rowspan="2">849</th>
+        </tr>
+        <tr>
+            <th>Manager</th>
+            <th>Benny Daniel</th>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>Group</th>
+            <th>Score</th>
+            <th>Result</th>
+            <th>Location</th>
+        </tr>
+        <tr>
+            <td>Ultra</td>
+            <td>90</td>
+            <td>Pass</td>
+            <td>Onsite</td>
+        </tr>
+        <tr>
+            <td>Mega</td>
+            <td>30</td>
+            <td>Fail</td>
+            <td>Offshore</td>
+        </tr>
+        <tr>
+            <td>Snow</td>
+            <td>70</td>
+            <td>Pass</td>
+            <td>Onsite</td>
+        </tr>
+    </table>
+    <h2>4</h2>
+    <table border="1" cellpadding="5" cellspacing="2" align="center">
+        <tr bgcolor="Teal">
+            <th>Device</th>
+            <th>Braand</th>
+            <th colspan="2">Specifications</th>
+        </tr>
+        <tr>
+            <td rowspan="3">Smartphone</td>
+            <td rowspan="3">Apple</td>
+            <th bgcolor="yellow">Model</th>
+            <th bgcolor="yellow">Storage</th>
+        </tr>
+        <tr>
+            <td>iPhone 12 Pro</td>
+            <td>256GB</td>
+        </tr>
+        <tr>
+            <td>iPhone SE</td>
+            <td>128GB</td>
+        </tr>
+        <tr>
+            <td>Laptop</td>
+            <td>HP</td>
+            <td colspan="2">15.6"Dispaly</td>
+        </tr>
+        <tr>
+            <td>Tablet</td>
+            <td>Samsung</td>
+            <td colspan="2">10.5Display</td>
+        </tr>
+    </table>
+    <h2>5</h2>
+    <table border="1" cellpadding="5" cellspacing="2" align="center">
+        <tr>
+            <th rowspan="3" align="center">Day</th>
+            <th colspan="3" align="center">Seminar</th>
+        </tr>
+        <tr>
+            <th colspan="2" align="center">Schedule</th>
+            <th rowspan="2" align="center">Topic</th>
+        </tr>
+        <tr>
+            <th align="center">Begin</th>
+            <th align="center">End</th>
+        </tr>
+        <tr>
+            <td rowspan="2">Monday</td>
+            <td rowspan="2" bgcolor="yellow">8:a.m.</td>
+            <td rowspan="2" bgcolor="blue green">5:p.m.</td>
+            <td align="center">Introduction to XML</td>
+        </tr>
+        <tr>
+            <td align="center">Validy:DTD and Relax NG</td>
+        </tr>
+        <tr>
+            <td rowspan="3">Tuesday</td>
+            <td bgcolor="yellow">8:00 a.m.</td>
+            <td bgcolor="yellow">11:00 a.m.</td>
+            <td align="center">XPath</td>
+        </tr>
+        <tr>
+            <td bgcolor="yellow">11:a.m.</td>
+            <td bgcolor="green">2:00 a.m.</td>
+            <td rowspan="2" align="center">XSL Transformations</td>
+        </tr>
+        <tr>
+            <td bgcolor="green">2:00 p.m.</td>
+            <td bgcolor="blue green">5:00 p.m</td>
+        </tr>
+        <tr>
+            <td>Wednesday</td>
+            <td bgcolor="yellow">8:00 a.m</td>
+            <td bgcolor="green">12:00 p.m.</td>
+            <td align="center">XSL Formatting objects</td>
+        </tr>
+    </table>
+    <h2>6</h2>
+    <table border="2" cellpadding="5" cellspacing="2" align="center">
+        <caption>lan's Timetable</caption>
+        <tr>
+            <td></td>
+            <td></td>
+            <td colspan="3" align="center">Morning</td>
+            <td align="center">lunch</td>
+            <td colspan="4" align="center">afternoon</td>
+            <td colspan="3" align="center">evening</td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td align="center">9-10am</td>
+            <td align="center">10-11am</td>
+            <td align="center">11-12am</td>
+            <td align="center">1-2pm</td>
+            <td align="center">2-3pm</td>
+            <td align="center">3-4pm</td>
+            <td align="center">4-5pm</td>
+            <td align="center">5-6pm</td>
+            <td align="center">6-7pm</td>
+            <td align="center">7-8pm</td>
+            <td align="center">8-9pm</td>
+        </tr>
+        <tr>
+            <td rowspan="2" align="center">work</td>
+            <td align="center">Monday</td>
+            <td colspan="3" align="center">Development Meeting</td>
+            <td></td>
+            <td colspan="3" align="center">Client Meeting</td>
+            <td align="center">commute</td>
+            <td colspan="3" align="center">Free</td>
+        </tr>
+        <tr>
+            <td align="center">Tuesday</td>
+            <td colspan="3" align="center">in Office</td>
+            <td></td>
+            <td colspan="7" align="center">in Office</td>
+        </tr>
+        <tr>
+            <td rowspan="2" align="center">Leture</td>
+            <td align="center">Wednesday</td>
+            <td colspan="3" align="center">CSC205</td>
+            <td></td>
+            <td colspan="7" align="center">Preparation</td>
+        </tr>
+        <tr>
+            <td align="center">Thursday</td>
+            <td colspan="3" align="center">MAM200</td>
+            <td></td>
+            <td colspan="3" align="center">Tutorials for MAM200</td>
+            <td colspan="4" align="center">Free</td>
+        </tr>
+        <tr>
+            <td align="center">Research</td>
+            <td align="center">Friday</td>
+            <td colspan="3" align="center">Research</td>
+            <td></td>
+            <td colspan="7" align="center">Research</td>
+        </tr>
+    </table>
+</body>
+</html>
